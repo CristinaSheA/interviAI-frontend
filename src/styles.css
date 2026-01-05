@@ -1,1 +1,64 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'primeicons/primeicons.css';
+
+body {
+  background-color: #e8e8e8;
+  font-optical-sizing: auto;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+}
+p-button, button {
+  cursor: pointer;
+  outline: none;
+  border: none;
+}
+
+.rounded {
+  border-radius: 16px;
+}
+.shadowed {
+  box-shadow: 1px 8px 12px 0px rgba(0, 0, 0, 0.14);
+  -webkit-box-shadow: 1px 8px 12px 0px rgba(0, 0, 0, 0.14);
+  -moz-box-shadow: 1px 8px 12px 0px rgba(0, 0, 0, 0.14);
+}
+.logo {
+  margin-bottom: 73px;
+  text-align: center;
+}
+.title {
+  display: block;
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #4f46e5;
+}
+.subtitle {
+  display: block;
+  font-size: 0.938rem;
+  color: #333333;
+}
+.main-text {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #333;
+  text-align: center;
+}
+
+
+
+.dark-hover:hover,
+.light-hover:hover {
+  transition: 0.35s;
+}
+.dark-hover:hover {
+  background-color: #4338ca !important;
+}
+.light-hover:hover {
+  background-color: #4e46e515 !important;
+}
+
+.greeting {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 58px;
+  text-align: left;
+}

@@ -1,0 +1,39 @@
+:host {
+  width: 100%;
+  height: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+select {
+  color: #4F46E5;
+  border: #4F46E5 2px solid;
+  margin: 5px 0px;
+  outline: none;
+  cursor: pointer;
+  padding: 15px;
+}
+option {
+  color: black;
+}
+option:hover{
+  background-color: #F5F3F3;
+}
+textarea {
+  color: #4F46E5;
+  border: #4F46E5 2px solid;
+  margin: 5px 0px;
+  outline: none;
+  padding: 15px;
+  resize: none;
+}
+
+.create-interview__start-btn {
+  background-color: #4F46E5;
+  font-weight: bold;
+  font-size: 20px;
+  color: white;
+  width: 100%;
+  margin-top: 20px;
+  padding: 20px 0;
+}

@@ -1,0 +1,49 @@
+
+
+<div class="logo">
+  <div class="title">IntervIA</div>
+  <div class="subtitle">Simulador de entrevistas con IA</div>
+</div>
+  @if(mode === 'login') {
+    <h2 class="main-text">Iniciar sesión</h2>
+  } @else {
+    <h2 class="main-text">Registrarse</h2>
+  }
+
+
+<form>
+  <input
+    pInputText
+    type="email"
+    placeholder="Email"
+    class="rounded input"
+  />
+  <p-password
+    placeholder="Contraseña"
+    class="input rounded password-field">
+</p-password>
+  <div class="actions">
+    @if(mode === 'login') {
+      <p-button
+        label="Iniciar sesión"
+        class="submit-btn rounded dark-hover">
+     </p-button>
+    } @else {
+      <p-button
+        label="Registrar"
+        class="submit-btn rounded dark-hover">
+     </p-button>
+    }
+    <div class="socials">
+      <p-button class="pi pi-google rounded dark-hover" rounded outlined></p-button>
+      <p-button class="pi pi-github rounded dark-hover" rounded outlined></p-button>
+    </div>
+  </div>
+
+  @if(mode === 'login') {
+    <a class="register" [routerLink]="['/auth/sign-up']">Crea una cuenta nueva</a>
+  } @else {
+    <a class="register" [routerLink]="['/auth/log-in']">Accede a tu cuenta</a>  
+  }
+</form>
+

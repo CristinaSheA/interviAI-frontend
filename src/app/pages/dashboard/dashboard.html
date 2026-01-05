@@ -1,0 +1,40 @@
+<div class="dashboard">
+  <app-sidebar></app-sidebar>
+
+  <main class="dashboard__main">
+    <div class="greeting">Hola, Jack 👋</div>
+
+    <section class="dashboard__stats">
+      <h2 class="dashboard__stats-title">Precisión global</h2>
+
+      <div class="dashboard__global-accuracy rounded">
+        <p-chart type="pie" [data]="data" [options]="options" />
+      </div>
+
+      <div class="dashboard__small-cards">
+        <section class="dashboard__card dashboard__card--history">
+          <h3 class="dashboard__card-title">Historial de entrevistas</h3>
+
+          <div class="dashboard__history-item rounded">
+            <div class="dashboard__history-date">21/12/2012 - 01:30:39</div>
+            <div class="dashboard__history-accuracy">40%</div>
+            <div class="dashboard__history-position">Sanidad - Auxiliar de Enfermería</div>
+          </div>
+        </section>
+
+        <section class="dashboard__card dashboard__card--weekly">
+          <h3 class="dashboard__card-title">Progreso semanal</h3>
+          <div class="dashboard__weekly-chart rounded">
+            <p-chart type="line" [data]="data" [options]="options" class="h-[30rem]" />
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <button class="dashboard__new-interview-btn rounded" [routerLink]="['/create-interview']">
+      Comenzar nueva entrevista
+    </button>
+  </main>
+</div>
+
+
